@@ -1,9 +1,9 @@
 import random
 
 def jeu_hasard():
-    # l'utilisateur saisie un nombre aleatoire compris entre 1 et 150
-    nombre_secret = random.randint(1, 150)
-    print("l'utilisateur saisie un nombre entre 1 et 150. Essaie de le deviner !")
+    # l'utilisateur saisie un nombre aleatoire compris entre 1 et 200
+    nombre_secret = random.randint(1, 200)
+    print("l'utilisateur saisie un nombre entre 1 et 200. Essaie de le deviner !")
 
     while True:
         try:
